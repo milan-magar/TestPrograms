@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "apps": [
+    {
+      "id": "3a57db8a",
+      "name": "8085",
+      "type": "python",
+      "target": "C:\\Users\\NewAdmin\\Desktop\\Projects\\8085\\automator.py",
+      "interpreter": "",
+      "icon": ""
+    },
+    {
+      "id": "6802cacf",
+      "name": "Assembly Web Editor",
+      "type": "web",
+      "target": "C:\\Users\\NewAdmin\\Desktop\\Projects\\Assembly\\index.html",
+      "interpreter": "",
+      "icon": ""
+    },
+    {
+      "id": "c5f4fc46",
+      "name": "Assembly Editor",
+      "type": "python",
+      "target": "C:\\Users\\NewAdmin\\Desktop\\Projects\\Assembly\\Assembly.py",
+      "interpreter": "",
+      "icon": ""
+    },
+    {
+      "id": "ccb53a06",
+      "name": "BCA",
+      "type": "web",
+      "target": "C:\\Users\\NewAdmin\\Desktop\\Projects\\BCA\\index.html",
+      "interpreter": "",
+      "icon": ""
+    },
+    {
+      "id": "b3576543",
+      "name": "Braille Art",
+      "type": "web",
+      "target": "C:\\Users\\NewAdmin\\Desktop\\Projects\\BrailleArtEditor\\index.html",
+      "interpreter": "",
+      "icon": ""
+    },
+    {
+      "id": "7057059f",
+      "name": "German Voice Translation",
+      "type": "web",
+      "target": "C:\\Users\\NewAdmin\\Desktop\\Projects\\Deutsche\\Voice_translation.html",
+      "interpreter": "",
+      "icon": ""
+    },
+    {
+      "id": "fa935623",
+      "name": "GUI to HTML",
+      "type": "web",
+      "target": "C:\\Users\\NewAdmin\\Desktop\\Projects\\GUI_to_html&Java\\index.html",
+      "interpreter": "",
+      "icon": ""
+    },
+    {
+      "id": "743b7b65",
+      "name": "Notepad",
+      "type": "python",
+      "target": "C:\\Users\\NewAdmin\\Desktop\\Projects\\Notepad\\Notepad.py",
+      "interpreter": "",
+      "icon": ""
+    },
+    {
+      "id": "be2d8b4d",
+      "name": "Previewer",
+      "type": "web",
+      "target": "C:\\Users\\NewAdmin\\Desktop\\Projects\\Previewer",
+      "interpreter": "",
+      "icon": ""
+    },
+    {
+      "id": "9162281b",
+      "name": "Productivity",
+      "type": "python",
+      "target": "C:\\Users\\NewAdmin\\Desktop\\Projects\\Productivity\\app.py",
+      "interpreter": "",
+      "icon": ""
+    },
+    {
+      "id": "2ce915d6",
+      "name": "Screenshots",
+      "type": "python",
+      "target": "C:\\Users\\NewAdmin\\Desktop\\Projects\\Screenshots\\screenshots.py",
+      "interpreter": "",
+      "icon": ""
+    }
+  ]
+}
